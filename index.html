@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="assets/fav.svg" type="image/x-icon">
+    <meta charset="UTF-8" />
+    <title>Thirdot</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<style>
+    body {
+        font-family: "inter", sans-serif;
+    }
+</style>
+
+<body class="overflow-x-hidden">
+    <!-- ================= NAVBAR ================= -->
+    <section class="navbar-section">
+        <nav class="bg-white fixed w-full z-20 top-0 border-b shadow-sm">
+            <div class="max-w-7xl flex items-center justify-between mx-auto px-4 py-4">
+
+                <!-- Logo -->
+                <a href="#" class="flex items-center">
+                    <img src="assets/logo1.webp" class="h-7" alt="third dot" />
+                </a>
+
+                <!-- Mobile Button -->
+                <button id="menu-btn" class="md:hidden text-gray-700 focus:outline-none">
+                    <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                </button>
+
+                <!-- Menu -->
+                <div id="menu" class="hidden md:flex items-center space-x-8">
+                    <a href="#" class="text-[#92278F] font-semibold">Home</a>
+                    <a href="#" class="text-gray-600 hover:text-[#92278F]">About</a>
+                    <a href="#" class="text-gray-600 hover:text-[#92278F]">Services</a>
+                    <a href="#" class="text-gray-600 hover:text-[#92278F]">Pricing</a>
+                    <a href="#" class="text-gray-600 hover:text-[#92278F]">Contact</a>
+                </div>
+
+                <!-- Button -->
+                <div class="hidden md:flex">
+                    <a href="#"
+                        class="h-10 px-6 rounded-full bg-[#92278F] flex justify-center items-center text-white font-semibold">
+                        Get Started
+                    </a>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden bg-white px-6 pb-6">
+                <div class="flex flex-col space-y-4">
+                    <a href="#" class="text-[#92278F] font-semibold">Home</a>
+                    <a href="#" class="text-gray-600">About</a>
+                    <a href="#" class="text-gray-600">Services</a>
+                    <a href="#" class="text-gray-600">Pricing</a>
+                    <a href="#" class="text-gray-600">Contact</a>
+                    <a href="#"
+                        class="mt-3 h-10 w-full rounded-full bg-[#92278F] flex justify-center items-center text-white font-semibold">
+                        Get Started
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </section>
+    <!-- ================= HERO ================= -->
+    <section class="hero-section bg-[#fffafc] pt-32 pb-20">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+
+            <!-- Left -->
+            <div>
+                <span
+                    class="inline-flex items-center gap-2 bg-[#F3E6F2] text-[#92278F] px-4 py-1 rounded-full text-sm font-semibold mb-6">
+                    <span class="w-2 h-2 bg-[#92278F] rounded-full"></span>
+                    THE FUTURE OF SOFTWARE
+                </span>
+
+                <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight text-gray-900">
+                    Engineering <br>
+                    <span class="text-[#92278F]">Brilliance</span><br>
+                    Through Code.
+                </h1>
+
+                <p class="mt-6 text-gray-600 max-w-xl">
+                    We transform complex challenges into elegant software solutions.
+                    From high-growth startups to Fortune 500 enterprises, we deliver digital excellence.
+                </p>
+
+                <div class="mt-8 flex flex-wrap gap-4">
+                    <a href="#"
+                        class="bg-[#92278F] text-white px-8 py-4 rounded-full font-semibold hover:bg-purple-700 transition">
+                        Start Your Project
+                    </a>
+                    <a href="#"
+                        class="border border-gray-900 px-8 py-4 rounded-full font-semibold hover:bg-gray-100 transition">
+                        View Portfolio
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right -->
+            <div class="relative">
+                <div class="rounded-3xl overflow-hidden shadow-xl">
+                    <img src="assets/hero-section.webp" class="w-full h-full object-cover" />
+                </div>
+                <div class="absolute bottom-4 left-4 sm:bottom-6 sm:left-6 bg-black/50 px-4 py-2 rounded-lg text-white">
+                    <h4 class="text-sm sm:text-lg font-bold">Innovation First</h4>
+                    <p class="text-xs sm:text-sm opacity-80">Designing for the modern web</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- ================= STATS ================= -->
+    <section class="w-full bg-gradient-to-r from-[#140014] via-[#1A081A] to-[#140014] py-20">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-4 gap-10 text-center">
+
+                <div>
+                    <h1 class="text-3xl sm:text-4xl md:text-6xl font-extrabold text-purple-500">250+</h1>
+                    <p class="mt-2 text-xs tracking-widest text-gray-300 uppercase">Projects Done</p>
+                </div>
+
+                <div>
+                    <h1 class="text-3xl sm:text-4xl md:text-6xl font-extrabold text-purple-500">120+</h1>
+                    <p class="mt-2 text-xs tracking-widest text-gray-300 uppercase">Happy Clients</p>
+                </div>
+
+                <div>
+                    <h1 class="text-3xl sm:text-4xl md:text-6xl font-extrabold text-purple-500">15+</h1>
+                    <p class="mt-2 text-xs tracking-widest text-gray-300 uppercase">Years of Exp.</p>
+                </div>
+
+                <div>
+                    <h1 class="text-3xl sm:text-4xl md:text-6xl font-extrabold text-purple-500">45+</h1>
+                    <p class="mt-2 text-xs tracking-widest text-gray-300 uppercase">Talented Devs</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- ================= OUR SERVICES ================= -->
+    <section class="flex flex-col justify-center items-center">
+        <div class="text-center py-10">
+            <h1 class="text-lg font-bold text-[#92278F]">OUR SERVICES</h1>
+            <h1 class="font-bold text-4xl">Solutions We Provide</h1>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 px-10">
+
+            <!-- Card 1 -->
+            <div
+                class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 hover:-translate-y-2">
+                <img src="assets/service.webp" class="w-full h-56 object-cover" />
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-3">Mobile Application Development</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        We create mobile apps that aren’t just functional — they’re addictive.
+                        Using Flutter, Android, and iOS, we deliver apps that load fast, look
+                        beautiful, and scale with your business.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div
+                class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 hover:-translate-y-2">
+                <img src="assets/service.webp" class="w-full h-56 object-cover" />
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-3">CMS Application Development</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        We design web solutions that work as hard as you do. From ERP, CRM,
+                        HRMS platforms to POS systems, booking platforms, and e-commerce
+                        dashboards.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div
+                class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 hover:-translate-y-2">
+                <img src="assets/service.webp" class="w-full h-56 object-cover" />
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-3">Digital Marketing</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        From scroll-stopping social media posts to SEO that ranks on Google’s
+                        front page, and high-converting Google & Meta ads — we handle it all.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div
+                class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 hover:-translate-y-2">
+                <img src="assets/service.webp" class="w-full h-56 object-cover" />
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-3">Digital Marketing</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        From scroll-stopping social media posts to SEO that ranks on Google’s
+                        front page, and high-converting Google & Meta ads — we handle it all.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div
+                class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 hover:-translate-y-2">
+                <img src="assets/service.webp" class="w-full h-56 object-cover" />
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-3">Digital Marketing</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        From scroll-stopping social media posts to SEO that ranks on Google’s
+                        front page, and high-converting Google & Meta ads — we handle it all.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div
+                class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 hover:-translate-y-2">
+                <img src="assets/service.webp" class="w-full h-56 object-cover" />
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-3">Digital Marketing</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        From scroll-stopping social media posts to SEO that ranks on Google’s
+                        front page, and high-converting Google & Meta ads — we handle it all.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- ================= PROJECTS ================= -->
+    <section class="flex flex-col justify-center items-center">
+        <div class="text-center py-10">
+            <h1 class="text-lg font-bold text-[#92278F]">SHOWCASE</h1>
+            <h1 class="font-bold text-4xl">Resent Projects</h1>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-20 ">
+            <!-- Card 1 -->
+            <div
+                class="relative bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 group">
+
+                <!-- Image -->
+                <img src="assets/service.webp"
+                    class="w-full h-56 object-cover transition-transform duration-300 group-hover:scale-105" />
+                <!-- Black Overlay -->
+                <div class="absolute inset-0 bg-black bg-opacity-60 flex items-center justify-center 
+           opacity-0 group-hover:opacity-100 transition-all duration-300">
+                    <!-- Project Name -->
+                    <h3 class="text-white text-xl font-semibold tracking-wide">
+                        thirdot
+                    </h3>
+
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div
+                class="relative bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 group">
+
+                <!-- Image -->
+                <img src="assets/service.webp"
+                    class="w-full h-56 object-cover transition-transform duration-300 group-hover:scale-105" />
+                <!-- Black Overlay -->
+                <div class="absolute inset-0 bg-black bg-opacity-60 flex items-center justify-center 
+           opacity-0 group-hover:opacity-100 transition-all duration-300">
+                    <!-- Project Name -->
+                    <h3 class="text-white text-xl font-semibold tracking-wide">
+                        thirdot
+                    </h3>
+
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div
+                class="relative bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 group">
+
+                <!-- Image -->
+                <img src="assets/service.webp"
+                    class="w-full h-56 object-cover transition-transform duration-300 group-hover:scale-105" />
+                <!-- Black Overlay -->
+                <div class="absolute inset-0 bg-black bg-opacity-60 flex items-center justify-center 
+           opacity-0 group-hover:opacity-100 transition-all duration-300">
+                    <!-- Project Name -->
+                    <h3 class="text-white text-xl font-semibold tracking-wide">
+                        thirdot
+                    </h3>
+
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div
+                class="relative bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 group">
+
+                <!-- Image -->
+                <img src="assets/service.webp"
+                    class="w-full h-56 object-cover transition-transform duration-300 group-hover:scale-105" />
+                <!-- Black Overlay -->
+                <div class="absolute inset-0 bg-black bg-opacity-60 flex items-center justify-center 
+           opacity-0 group-hover:opacity-100 transition-all duration-300">
+                    <!-- Project Name -->
+                    <h3 class="text-white text-xl font-semibold tracking-wide">
+                        thirdot
+                    </h3>
+
+                </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div
+                class="relative bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 group">
+
+                <!-- Image -->
+                <img src="assets/service.webp"
+                    class="w-full h-56 object-cover transition-transform duration-300 group-hover:scale-105" />
+                <!-- Black Overlay -->
+                <div class="absolute inset-0 bg-black bg-opacity-60 flex items-center justify-center 
+           opacity-0 group-hover:opacity-100 transition-all duration-300">
+                    <!-- Project Name -->
+                    <h3 class="text-white text-xl font-semibold tracking-wide">
+                        thirdot
+                    </h3>
+
+                </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div
+                class="relative bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 group">
+
+                <!-- Image -->
+                <img src="assets/service.webp"
+                    class="w-full h-56 object-cover transition-transform duration-300 group-hover:scale-105" />
+                <!-- Black Overlay -->
+                <div class="absolute inset-0 bg-black bg-opacity-60 flex items-center justify-center 
+           opacity-0 group-hover:opacity-100 transition-all duration-300">
+                    <!-- Project Name -->
+                    <h3 class="text-white text-xl font-semibold tracking-wide">
+                        thirdot
+                    </h3>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- ================= ARTICALS ================= -->
+    <section class="flex flex-col justify-center items-center">
+        <div class="text-center py-10">
+            <h1 class="text-lg font-bold text-[#92278F]">INSIGHTS</h1>
+            <h1 class="font-bold text-4xl">Latest Articles</h1>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 px-10 py-4">
+            <!-- Card 1 -->
+            <div
+                class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 hover:-translate-y-2">
+                <img src="assets/service.webp" class="w-full h-56 object-cover" />
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-3">Mobile Application Development</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        We create mobile apps that aren’t just functional — they’re addictive.
+                        Using Flutter, Android, and iOS, we deliver apps that load fast, look
+                        beautiful, and scale with your business.
+                    </p>
+                    <h3 class="text-[#92278F] font-semibold">Read More</h3>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div
+                class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 hover:-translate-y-2">
+                <img src="assets/service.webp" class="w-full h-56 object-cover" />
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-3">CMS Application Development</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        We design web solutions that work as hard as you do. From ERP, CRM,
+                        HRMS platforms to POS systems, booking platforms, and e-commerce
+                        dashboards.
+                    </p>
+                    <h3 class="text-[#92278F] font-semibold">Read More</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ================= FOOTER ================= -->
+    <section>
+        <footer class="bg-[#1A081A] text-white">
+            <div class="mx-auto w-full max-w-screen-xl px-6 py-12">
+
+                <!-- Top Section -->
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-10">
+
+                    <!-- Brand -->
+                    <div>
+                        <a href="/" class="flex items-center mb-4">
+                            <img src="assets/thirdot-logo-white.webp" class="h-8 me-3" alt="Thirdot Logo" />
+                        </a>
+                        <p class="text-sm leading-relaxed text-white/80">
+                            Thirdot delivers innovative web, app, eCommerce, SEO, and digital marketing solutions that
+                            drive real business growth and digital impact worldwide.
+                        </p>
+                    </div>
+
+                    <!-- Services -->
+                    <div>
+                        <h2 class="mb-4 text-sm font-semibold uppercase text-white">Services</h2>
+                        <ul class="space-y-2 text-sm text-white/80">
+                            <li><a href="#" class="hover:text-white transition">Web Development</a></li>
+                            <li><a href="#" class="hover:text-white transition">Mobile App Development</a></li>
+                            <li><a href="#" class="hover:text-white transition">eCommerce Solutions</a></li>
+                            <li><a href="#" class="hover:text-white transition">SEO Optimization</a></li>
+                            <li><a href="#" class="hover:text-white transition">Digital Marketing</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Company -->
+                    <div>
+                        <h2 class="mb-4 text-sm font-semibold uppercase text-white">Company</h2>
+                        <ul class="space-y-2 text-sm text-white/80">
+                            <li><a href="#" class="hover:text-white transition">About Us</a></li>
+                            <li><a href="#" class="hover:text-white transition">Our Team</a></li>
+                            <li><a href="#" class="hover:text-white transition">Careers</a></li>
+                            <li><a href="#" class="hover:text-white transition">Portfolio</a></li>
+                            <li><a href="#" class="hover:text-white transition">Contact</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Contact -->
+                    <div>
+                        <h2 class="mb-4 text-sm font-semibold uppercase text-white">Contact</h2>
+                        <ul class="space-y-2 text-sm text-white/80">
+                            <li>Email: <span class="text-white font-medium">info@thirdot.com</span></li>
+                            <li>Phone: <span class="text-white font-medium">+92 300 0000000</span></li>
+                            <li>Location: <span class="text-white font-medium">Karachi, Pakistan</span></li>
+                        </ul>
+                    </div>
+
+                </div>
+
+                <!-- Divider -->
+                <hr class="my-10 border-white/20" />
+
+                <!-- Bottom Bar -->
+                <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+
+                    <span class="text-sm text-center md:text-left text-white/80">
+                        © 2026 <span class="font-semibold text-white">Thirdot</span>. All Rights Reserved.
+                    </span>
+
+                    <!-- Social Icons -->
+                    <div class="flex gap-4">
+                        <a href="#"
+                            class="w-9 h-9 flex items-center justify-center rounded-full bg-white/10 hover:bg-white transition text-white">
+                            <!-- facebook -->
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M13.135 6H15V3h-1.865a4.147 4.147 0 0 0-4.142 4.142V9H7v3h2v9.938h3V12h2.021l.592-3H12V6.591A.6.6 0 0 1 12.592 6h.543Z" />
+                            </svg>
+                        </a>
+
+                        <a href="#"
+                            class="w-9 h-9 flex items-center justify-center rounded-full bg-white/10 hover:bg-white transition text-white">
+                            <!-- twitter -->
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M23.954 4.569c-.885.389-1.83.654-2.825.775 1.014-.611 1.794-1.574 2.163-2.724-.951.555-2.005.959-3.127 1.184-.897-.959-2.178-1.559-3.594-1.559-2.723 0-4.928 2.204-4.928 4.917 0 .39.045.765.127 1.124-4.094-.205-7.725-2.165-10.159-5.144-.424.722-.666 1.561-.666 2.475 0 1.708.87 3.213 2.188 4.096-.807-.026-1.566-.248-2.228-.616v.061c0 2.385 1.693 4.374 3.946 4.827-.413.111-.849.171-1.296.171-.314 0-.615-.03-.916-.086.631 1.953 2.445 3.377 4.6 3.417-1.68 1.319-3.809 2.105-6.102 2.105-.39 0-.779-.023-1.17-.067 2.189 1.394 4.768 2.209 7.557 2.209 9.054 0 14-7.496 14-13.986 0-.21 0-.423-.016-.637.961-.689 1.8-1.56 2.46-2.548z" />
+                            </svg>
+                        </a>
+
+                        <a href="#"
+                            class="w-9 h-9 flex items-center justify-center rounded-full bg-white/10 hover:bg-white transition text-white">
+                            <!-- github -->
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.166 6.839 9.489..." />
+                            </svg>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </footer>
+    </section>
+    <script>
+        const menuBtn = document.getElementById("menu-btn");
+        const mobileMenu = document.getElementById("mobile-menu");
+
+        menuBtn.addEventListener("click", () => {
+            mobileMenu.classList.toggle("hidden");
+        });
+    </script>
+</body>
+
+</html>
